@@ -1,1 +1,3 @@
-Link for Project wiki docs version (includes project vision and such)
+[Functional Requirements](https://github.com/xatkit-bot-platform/labs-ut-platform/wiki/Functional-Requirement-(User-Stories))
+
+[Non-Functional Requirements](https://github.com/xatkit-bot-platform/labs-ut-platform/wiki/Non-functional-Requirements)
