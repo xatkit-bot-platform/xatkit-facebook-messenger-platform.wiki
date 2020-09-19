@@ -2,6 +2,7 @@
 * Code coverage is 100% - is checked using Codecov.
 * The code should be maintainable to acceptable extent by Xatkit developers after Team Tutkit is done writing it. This is checked by Xatkit developers.
 * Network Resilience - upon a connection issue, the last message should be resent at least 3 times with increasing delays. This is tested by breaking the connector and sending messages (which are logged).
+* The connector takes care of validating web-hook events. This is tested by sending fake web-hook events to the connector and seeing whether it notices.
 
 **Used architecture**  
 
