@@ -1,4 +1,4 @@
-# Welcome to the Facebook Messenger Connector Wiki
+# Welcome to the Xatkit Facebook Messenger Connector Wiki
 Project members:
 * Taido Purason (taidopurason)
 * Andreas Teder (AndreasTeder)
