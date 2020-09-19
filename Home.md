@@ -1,9 +1,9 @@
 # Welcome to the Facebook Messenger Connector Wiki
 Project members:
-Taido Purason (taidopurason)
-Andreas Teder (AndreasTeder)
-Marc David (MarcDavid99)
-Frederik Raud (Raud0)
+* Taido Purason (taidopurason)
+* Andreas Teder (AndreasTeder)
+* Marc David (MarcDavid99)
+* Frederik Raud (Raud0)
 ## Iterations
 [1st Iteration](https://github.com/xatkit-bot-platform/labs-ut-platform/wiki/1st-Iteration)  
 [2nd Iteration](https://github.com/xatkit-bot-platform/labs-ut-platform/wiki/2nd-Iteration)  
