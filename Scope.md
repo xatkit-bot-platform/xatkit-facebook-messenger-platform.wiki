@@ -1,7 +1,7 @@
 # Iteration 2
-[#10](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/10) - 3h | Add verification for webhook post request  
-[#12](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/12) - 3h | Implement ability to extract and keep track of users ID  
-[#13](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/13) - 3h | Implement ability for the connector to receive raw text from message  
+[#10](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/10) - 3h  Add verification for webhook post request  
+[#12](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/12) - 3h  Implement ability to extract and keep track of users ID  
+[#13](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/13) - 3h  Implement ability for the connector to receive raw text from message  
 [#14](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/14) - 3h  
 [#15](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/15) - 3h  
 [#16](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/16) - 3h  
