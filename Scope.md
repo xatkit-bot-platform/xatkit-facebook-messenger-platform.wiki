@@ -1,4 +1,5 @@
 # Iteration 2
+**Initial Estimate Total h**  
 [#10](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/10) - **3h**: Add verification for webhook post request  
 [#12](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/12) - **4h**: Implement ability to extract and keep track of users ID  
 [#13](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/13) - **2h**: Implement ability for the connector to receive raw text from message  
@@ -16,10 +17,14 @@
 [#25](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/25) - **4h**: Integrate Codecov to project  
 [#26](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/26) - **4h**: Have all members download and install checkstyle  
 [#27](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/27) - **4h**: Have all members get a Facebook Developers account and set up development bot slot  
-[#28](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/28) - **h**: Add ability for the connector to see when rich messaging features are interacted with  
-[#29](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/29) - **h**: Implement sending of one-time Notification  
-[#30](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/30) - **h**: Implement sending messages using the Facebook Tag system  
-[#31](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/31) - **h**: Add ability for the connector to set Tags for user  
-[#32](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/32) - **h**: Implement use of attach  
-[#33](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/33) - **h**: Add ability to send media templates  
-[#34](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/34) - **h**: Test non functional requirements  
+# Iteration 3
+**Initial Estimate Total h**  
+[#28](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/28) - **10h**: Add ability for the connector to see when rich messaging features are interacted with  
+[#29](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/29) - **4h**: Implement sending of one-time Notification  
+[#30](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/30) - **5h**: Implement sending messages using the Facebook Tag system  
+[#34](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/34) - **10h**: Test non functional requirements  
+# Iteration 4
+**Initial Estimate Total h**  
+[#31](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/31) - **5h**: Add ability for the connector to set Tags for user  
+[#32](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/32) - **3h**: Implement use of attach  
+[#33](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/33) - **8h**: Add ability to send media templates  
