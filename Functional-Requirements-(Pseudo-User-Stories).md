@@ -8,6 +8,7 @@
     1. The developer has to insert a verification token into a configurations file, which the connector knows how to read.
     1. The developer has to insert an access token into a configurations file, which the connector knows how to read.
     1. The connector takes care of the rest automatically upon starting a session.
+    1. The connector should automatically verify the webhook post requests.
 1. The connector connects to Facebook automatically. [UC-3](https://github.com/xatkit-bot-platform/labs-ut-platform/wiki/Use-Cases#subroutine-uc-3-authentication)
     1. The connector automatically authenticates itself with the inserted tokens.
 1. The connector is able to handle multiple sessions at the same time.
