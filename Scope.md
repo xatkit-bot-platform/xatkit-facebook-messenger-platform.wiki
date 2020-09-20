@@ -16,3 +16,10 @@
 [#25](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/25) - **4h**: Integrate Codecov to project  
 [#26](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/26) - **4h**: Have all members download and install checkstyle  
 [#27](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/27) - **4h**: Have all members get a Facebook Developers account and set up development bot slot  
+[#28](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/28) - **h**: Add ability for the connector to see when rich messaging features are interacted with  
+[#29](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/29) - **h**: Implement sending of one-time Notification  
+[#30](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/30) - **h**: Implement sending messages using the Facebook Tag system  
+[#31](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/31) - **h**: Add ability for the connector to set Tags for user  
+[#32](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/32) - **h**: Implement use of attach  
+[#33](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/33) - **h**: Add ability to send media templates  
+[#34](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/34) - **h**: Test non functional requirements  
