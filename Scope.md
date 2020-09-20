@@ -1,5 +1,5 @@
 # Iteration 2
-[#10](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/10) - 3h Add verification for webhook post request →
+[#10](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/10)    3h    Add verification for webhook post request
 [#11](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/11) - 3h  
 [#12](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/12) - 3h   
 [#13](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/13) - 3h  
