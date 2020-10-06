@@ -9,4 +9,3 @@
 * [Iteration 3 tasks.](https://github.com/xatkit-bot-platform/labs-ut-platform/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iteration+3%22)
 * [Iteration 4 tasks.](https://github.com/xatkit-bot-platform/labs-ut-platform/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iteration+4%22)
 ## [Release Notes](https://github.com/xatkit-bot-platform/labs-ut-platform/wiki/Release-Notes)
-## Collaboration Infrastructure
