@@ -13,6 +13,13 @@
 [#25](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/25) - **4h**: Integrate Codecov to project  
 [#26](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/26) - **4h**: Have all members download and install checkstyle  
 [#27](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/27) - **4h**: Have all members get a Facebook Developers account and set up development bot slot  
+[#35](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/35) - **2h**: Create a basic message receiver for demo purposes  
+[#36](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/36) - **2h**: Create a basic message sender for demo purposes  
+[#38](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/38) - **4h**: Update platform according to the updates to Xatkit  
+[#39](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/39) - **4h**: Make validation work even if the message contains special characters  
+[#42](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/42) - **3h**: Facebook Messenger Confused by Not Getting a Response? 
+[#43](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/43) - **5h**: The connector accepts reactions
+[#44](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/44) - **4h**: Ability to add delay with typing shown
 # Iteration 3
 **Initial Estimate Total h**  
 [#16](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/16) - **5h**: Make the connector recognize when someone writes on Facebook Wall  
