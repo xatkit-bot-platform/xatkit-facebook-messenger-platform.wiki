@@ -1,6 +1,6 @@
 # Iteration 2
 **Initial Estimate Total 66h**  
-**2nd Estimate Total 71h**  
+**Renewed Estimate Total 71h**  
 [#10](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/10) - **3h**: Add verification for webhook post request  
 [#12](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/12) - **4h**: Implement ability to extract and keep track of users ID  
 [#13](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/13) - **2h**: Implement ability for the connector to receive raw text from message  
@@ -22,7 +22,7 @@
 [#43](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/43) - **5h**: The connector accepts reactions  
 [#44](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/44) - **4h**: Ability to add delay with typing shown  
 # Iteration 3
-**Initial Estimate Total h**  
+**Initial Estimate Total 49h**  
 [#16](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/16) - **5h**: Make the connector recognize when someone writes on Facebook Wall  
 [#18](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/18) - **5h**: Add ability to send private replies  
 [#20](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/18) - **5h**: Add ability to send files directly  
