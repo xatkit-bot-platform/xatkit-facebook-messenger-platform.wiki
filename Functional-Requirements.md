@@ -25,7 +25,7 @@
 1. The connector handles sending messages to Facebook [UC-1](https://github.com/xatkit-bot-platform/labs-ut-platform/wiki/Use-Cases#uc-1-reply-to-incoming-message)
     1. The connector can send standard messages 
     1. The connector can send one-time Notification
-    1. The connector can send Private replies
+    1. The connector can send Private replies. [UC-4]
     1. The connector can send messages using the Facebook Tag system
         1. The connector can set Tags for user
     1. The connector can attach multimedia to messages. (audio, images, videos, files)
