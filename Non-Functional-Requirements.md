@@ -9,4 +9,4 @@ For development, we will use IntelliJ IDEA Ultimate. For testing the quality of 
 1. The connector will be able to handle connection issues. We will test this by attempting to send messages over an intentionally broken connection. [UC-1 Alternative Scenario](https://github.com/xatkit-bot-platform/labs-ut-platform/wiki/Use-Cases#uc-1-reply-to-incoming-message)
     1. A Xatkit standard is to resend the last message 3 times with increasing delays if there is no response.
 1. The connector takes care of validating web-hook events. This is tested by sending fake web-hook events to the connector and seeing whether it notices.
-1. The connector will be secured against injections and spoofs. TODO: see how to validate or delete 
+1. The connector will be secured against injections and spoofs. This is tested by mocking the connector and attempting to use common attacks on it.
