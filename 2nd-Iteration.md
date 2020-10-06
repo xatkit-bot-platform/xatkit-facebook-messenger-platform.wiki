@@ -2,8 +2,8 @@
 * Our Facebook Messenger connector can receive and send different types of messages. 
 ## Continuous Integration
 * Continuous integration has been set up using Travis CI, which builds the platform connector, runs the tests and let's the team know if one of them does not pass. 
-## Detailed Requirements
-## I/O Pairs and Examples
+## [Detailed Requirements](https://github.com/xatkit-bot-platform/labs-ut-platform/wiki/Use-Cases)
+## I/O Graph
 ## Scope
 * For iteration 3, the main goal is to finish the functionality of the platform connector, so that for iteration 4 we could create a bot that shows the connectors functionality.
 * [Iteration 3 tasks.](https://github.com/xatkit-bot-platform/labs-ut-platform/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iteration+3%22)
