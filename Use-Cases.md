@@ -5,6 +5,8 @@ User has a Facebook Developer account, a Facebook Messenger app, a webhook app, 
 Developer  
 **Main scenario:**  
 1. The developer sends a message to the bot through Facebook Messenger.
+    1. The message includes a text.
+    2. Or it included an attachment instead. 
 1. The connector takes care of receiving the message and confirming to Facebook that the message has been received.
 1. The connector creates a new session for this specific user (in this case developer)
 1. The developer now uses the methods provided by Xatkit Core and the connector to creature conversational logic. The sausage-making is hidden from the developer.
