@@ -5,12 +5,8 @@
 [#13](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/13) - **2h**: Implement ability for the connector to receive raw text from message  
 [#14](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/14) - **4h**: Make the connector be able to see if a sent message is read  
 [#15](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/15) - **5h**: Add message delivery process handling  
-[#16](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/16) - **4h**: Make the connector recognize when someone writes on Facebook Wall  
 [#17](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/17) - **4h**: Implement ability to handle sending messages to Facebook  
-[#18](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/18) - **3h**: Add ability to send private replies  
 [#19](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/18) - **2h**: Add ability to send embeds using URLs  
-[#20](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/18) - **3h**: Add ability to send files directly  
-[#21](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/18) - **4h**: Add ability to send generic message templates to messenger  
 [#22](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/18) - **8h**: Research technologies for testing  
 [#23](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/23) - **4h**: Integrate TravisCI to project  
 [#24](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/24) - **4h**: Integrate Codacy to project  
@@ -19,6 +15,10 @@
 [#27](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/27) - **4h**: Have all members get a Facebook Developers account and set up development bot slot  
 # Iteration 3
 **Initial Estimate Total h**  
+[#16](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/16) - **5h**: Make the connector recognize when someone writes on Facebook Wall  
+[#18](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/18) - **5h**: Add ability to send private replies  
+[#20](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/18) - **5h**: Add ability to send files directly  
+[#21](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/18) - **5h**: Add ability to send generic message templates to messenger  
 [#28](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/28) - **10h**: Add ability for the connector to see when rich messaging features are interacted with  
 [#29](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/29) - **4h**: Implement sending of one-time Notification  
 [#30](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/30) - **5h**: Implement sending messages using the Facebook Tag system  
