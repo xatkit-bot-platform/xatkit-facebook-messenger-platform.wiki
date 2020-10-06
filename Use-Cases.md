@@ -68,4 +68,17 @@ Developer
 **Main scenario:**  
 1. The developer wants to write a bot for Facebook Messenger, using Xatkit, but hasn't done so before.
 1. They look at how an example bot is written for any other platform and use the formula for writing a Facebook Messenger bot with the connector.
-1. It works and converting a bot to work for Facebook Messenger is as easy as following a few steps according to the wiki and punching in the tokens.
+1. Converting a bot to work for Facebook Messenger is doable just by following a few steps according to the wiki and punching in the tokens.
+
+
+
+## UC-5: Extending and repairing the Connector  
+**Preconditions:**  
+The developer is already familiar with Xatkit architecture.
+**Primary actor:**  
+Developer  
+**Main scenario:**  
+1. Something is wrong with the connector.
+1. The developer can start out by seeing where the failure could have occurred, since most of the code has test coverage.
+1. The developer can also dive in deeper and read the code. It will be clean and easy to read.
+1. The structure of the project makes sense and adheres to the style recommended by the OOP paradigm.
