@@ -57,3 +57,15 @@ Developer
 
 **Alternative scenarios:**  
 1. If the developer's verification or access token is not accepted, Facebook Messenger will return an error code in addition to logging the event on their own side. The connector will also log the incident.
+
+
+
+## UC-4: Using the Facebook Messenger Connector as a modular extension of Xatkit  
+**Preconditions:**  
+The developer is already familiar with Xatkit architecture.
+**Primary actor:**  
+Developer  
+**Main scenario:**  
+1. The developer wants to write a bot for Facebook Messenger, using Xatkit, but hasn't done so before.
+1. They look at how an example bot is written for any other platform and use the formula for writing a Facebook Messenger bot with the connector.
+1. It works and converting a bot to work for Facebook Messenger is as easy as following a few steps according to the wiki and punching in the tokens.
