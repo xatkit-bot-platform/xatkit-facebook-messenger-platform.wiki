@@ -32,8 +32,8 @@
         1. The connector can send embeds using an URL.
         1. The connector can send files directly from its server.
         1. The connector can use attachment_id, so that reused multimedia does not need to be uploaded more than once.
-1. The connector can send Message Templates to Facebook Messenger. 
-    1. The connector can send generic templates. [UC-2](https://github.com/xatkit-bot-platform/labs-ut-platform/wiki/Use-Cases#uc-2-sending-a-template-to-every-person-upon-receiving-events-from-other-platform)
-    1. The connector can send media templates.
+        1. The connector can send Message Templates to Facebook Messenger. 
+        1. The connector can send generic templates. [UC-2](https://github.com/xatkit-bot-platform/labs-ut-platform/wiki/Use-Cases#uc-2-sending-a-template-to-every-person-upon-receiving-events-from-other-platform)
+        1. The connector can send media templates.
         1. The connector can send media using attachment_id.
         1. The connector can send media using Facebook URL.
