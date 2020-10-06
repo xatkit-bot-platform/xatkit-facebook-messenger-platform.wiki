@@ -62,7 +62,7 @@ Developer
 
 ## UC-4: Using the Facebook Messenger Connector as a modular extension of Xatkit  
 **Preconditions:**  
-The developer is already familiar with Xatkit architecture.
+The developer is already familiar with Xatkit architecture.  
 **Primary actor:**  
 Developer  
 **Main scenario:**  
@@ -74,7 +74,7 @@ Developer
 
 ## UC-5: Extending and repairing the Connector  
 **Preconditions:**  
-The developer is already familiar with Xatkit architecture.
+The developer is already familiar with Xatkit architecture.  
 **Primary actor:**  
 Developer  
 **Main scenario:**  
