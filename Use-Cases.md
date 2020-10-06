@@ -31,7 +31,7 @@ Developer
 1. Upon receiving confirmation, the connector returns to the 'READY' state.  
 
 **Alternative scenarios:**  
-1. The connector is sent a message before it returns to its 'READY' state. The connector saves the message in a queue. (TODO: How should we actually handle this?)
+1. The connector is sent a message before it returns to its 'READY' state. Xatkit Core takes care of how several messages in a row should be handled.
 1. The developer's defined standard template is not accepted for any reason. The connector will receive an error code from Facebook Messenger and log the incident.
 1. The connector loses connection and can't send the message. It will then try to send the message again 3 times with increasing intervals. Upon further failure, the issue will be logged.
 
