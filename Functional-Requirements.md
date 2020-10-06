@@ -3,7 +3,7 @@
 **The connector** is the system itself.  
 **Bot** is the written program by the user that uses Xatkit and Facebook connector.  
 ## List of Requirements
-1. The connector follows Xatkit architecture (e.g. IntentProvider). It is a module of Xatkit and must therefore extend it.
+1. The connector follows Xatkit architecture (e.g. IntentProvider). It is a module of Xatkit and must therefore extend it. [UC-4]
 1. The connector takes care of authentication with minimal effort on the developer's part. [UC-3](https://github.com/xatkit-bot-platform/labs-ut-platform/wiki/Use-Cases#subroutine-uc-3-authentication)
     1. The developer has to insert a verification token into a configurations file, which the connector knows how to read.
     1. The developer has to insert an access token into a configurations file, which the connector knows how to read.
@@ -25,7 +25,7 @@
 1. The connector handles sending messages to Facebook [UC-1](https://github.com/xatkit-bot-platform/labs-ut-platform/wiki/Use-Cases#uc-1-reply-to-incoming-message)
     1. The connector can send standard messages 
     1. The connector can send one-time Notification
-    1. The connector can send Private replies. [UC-4]
+    1. The connector can send Private replies.
     1. The connector can send messages using the Facebook Tag system
         1. The connector can set Tags for user
     1. The connector can attach multimedia to messages. (audio, images, videos, files)
