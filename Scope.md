@@ -1,6 +1,6 @@
 # Iteration 2
 **Initial Estimate Total 66h**  
-**2nd Estimate Total 71h**
+**2nd Estimate Total 71h**  
 [#10](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/10) - **3h**: Add verification for webhook post request  
 [#12](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/12) - **4h**: Implement ability to extract and keep track of users ID  
 [#13](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/13) - **2h**: Implement ability for the connector to receive raw text from message  
