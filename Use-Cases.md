@@ -12,7 +12,7 @@ Developer
 1. The connector returns to the state where it waits for a message -- 'READY'.  
 
 **Alternative scenarios:**  
-1. The connector is sent a message before it returns to its 'READY' state. The connector saves the message in a queue. (TODO: How should we actually handle this?)
+1. The connector is sent a message before it returns to its 'READY' state.
 1. The connector loses connection and can't send the message. It will then try to send the message again 3 times with increasing intervals. Upon further failure, the issue will be logged.
 
 
