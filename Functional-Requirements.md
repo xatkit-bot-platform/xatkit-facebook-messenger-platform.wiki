@@ -11,8 +11,8 @@
     1. The connector should automatically verify the webhook post requests.
 1. The connector connects to Facebook automatically. [UC-3](https://github.com/xatkit-bot-platform/labs-ut-platform/wiki/Use-Cases#subroutine-uc-3-authentication)
     1. The connector automatically authenticates itself with the inserted tokens.
-1. The connector is able to handle multiple sessions at the same time.
-    1. The connector creates a new session for every incoming connection. [UC-1](https://github.com/xatkit-bot-platform/labs-ut-platform/wiki/Use-Cases#uc-1-reply-to-incoming-message)
+1. The connector is able to handle multiple sessions at the same time. [UC-1](https://github.com/xatkit-bot-platform/labs-ut-platform/wiki/Use-Cases#uc-1-reply-to-incoming-message)  
+    1. The connector creates a new session for every incoming connection. 
 1. The connector receives events from Facebook Messenger. 
     1. The connector extracts and keeps track of sender IDs.  [UC-1](https://github.com/xatkit-bot-platform/labs-ut-platform/wiki/Use-Cases#uc-1-reply-to-incoming-message)
           1. The connector also implements reading additional information about the sender's, like their name and their profile picture.
