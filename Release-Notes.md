@@ -4,6 +4,7 @@ _2nd iteration_
 * The connector is able to connect Facebook and receive events.
     * The connector is able to receive `messages`.
     * The connector is able to receive `message_reactions`.
+* The connector can respond to the sender tied to an event.
 * The connector can create intents from raw text extracted from Messages and Reactions.
 * The connector validates events.
 * The connector can send messages with Text.
