@@ -36,3 +36,4 @@
 [#33](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/33) - **8h**: Add ability to send media templates  
 # Iteration 4
 **Initial Estimate Total h**  
+The 4th iteration will focus on creating our [proof of concept bot](https://github.com/xatkit-bot-platform/labs-ut-bot/wiki/Scope).
