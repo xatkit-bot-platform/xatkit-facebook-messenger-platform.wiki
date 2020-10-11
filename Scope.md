@@ -18,7 +18,7 @@
 [#36](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/36) - **2h**: Create a basic message sender for demo purposes  
 [#38](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/38) - **4h**: Update platform according to the updates to Xatkit  
 [#39](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/39) - **4h**: Make validation work even if the message contains special characters  
-[#42](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/42) - **3h**: Facebook Messenger Confused by Not Getting a Response? 
+[#42](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/42) - **3h**: Facebook Messenger Confused by Not Getting a Response?  
 [#43](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/43) - **5h**: The connector accepts reactions  
 [#44](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/44) - **4h**: Ability to add delay with typing shown  
 # Iteration 3
