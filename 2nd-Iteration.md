@@ -4,7 +4,7 @@
 ## Continuous Integration
 * Continuous integration has been set up using Travis CI, which builds the platform connector, runs the tests and let's the team know if one of them does not pass. 
 ## [Detailed Requirements](https://github.com/xatkit-bot-platform/labs-ut-platform/wiki/Use-Cases)
-## UI wireframes/mockups
+## Input-Output Flow
 Communications are based on sending rest requests. The body content is written in JSON and must follow the format specified by the [Send API](https://developers.facebook.com/docs/messenger-platform/reference/send-api/).  
 The Basic pattern of communication that everything follows goes like this:  
 1. Somebody writes to a bot using the connector on Facebook Messenger.  
