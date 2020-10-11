@@ -17,7 +17,7 @@ _2nd iteration_
 ## Bugs: 
 * [#41](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/41) SocketTimeoutException
 ## Configuration properties
-`xatkit.messenger.handle_reactions` to enable `message_reactions` handling (false by default).
-xatkit.messenger.handle_deliveries to enable `message_deliveries` handling (false by default).
-xatkit.messenger.handle_read to enable `message_reads` handling (false by default).
-xatkit.messenger.auto_seen to automatically mark message as seen (false by default).
+* `xatkit.messenger.handle_reactions` to enable `message_reactions` handling (false by default).
+* `xatkit.messenger.handle_deliveries` to enable `message_deliveries` handling (false by default).
+* `xatkit.messenger.handle_read` to enable `message_reads` handling (false by default).
+* `xatkit.messenger.auto_seen` to automatically mark message as seen (false by default).
