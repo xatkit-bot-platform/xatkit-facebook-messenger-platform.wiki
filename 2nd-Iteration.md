@@ -17,6 +17,7 @@ The Basic pattern of communication that everything follows goes like this:
 1. The bot chooses a reply according to its logic.  
 1. The connector translates the reply into the Send API format.  
 1. The reply is sent back to Facebook Messenger, using the id of the sender that initiated the interaction.  
+
 **You can see that the communication pattern being followed is the client-server model.**  
 ## Scope
 * For iteration 3, the main goal is to finish the functionality of the platform connector, so that for iteration 4 we could create a bot that shows the connectors functionality.
