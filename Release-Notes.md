@@ -16,6 +16,7 @@ _2nd iteration_
 * The connector can automatically set a message as seen. This feature has to be enabled in the configuration. Currently it is still experimental (works, but throws exceptions, has to be fixed)
 ## Bugs: 
 * [#41](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/41) SocketTimeoutException
+* [#53](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/53) Automatic mark as seen throws exceptions
 ## Configuration properties
 * `xatkit.messenger.handle_reactions` to enable `message_reactions` handling (false by default).
 * `xatkit.messenger.handle_deliveries` to enable `message_deliveries` handling (false by default).
