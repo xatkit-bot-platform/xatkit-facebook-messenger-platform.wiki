@@ -22,7 +22,7 @@
 [#43](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/43) - **5h**: The connector accepts reactions  
 [#44](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/44) - **4h**: Ability to add delay with typing shown  
 # Iteration 3
-**Initial Estimate Total 49h**  
+**Initial Estimate Total 65h**  
 [#16](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/16) - **5h**: Make the connector recognize when someone writes on Facebook Wall  
 [#18](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/18) - **5h**: Add ability to send private replies  
 [#20](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/18) - **5h**: Add ability to send files directly  
@@ -31,8 +31,8 @@
 [#29](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/29) - **4h**: Implement sending of one-time Notification  
 [#30](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/30) - **5h**: Implement sending messages using the Facebook Tag system  
 [#34](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/34) - **10h**: Test non functional requirements  
-# Iteration 4
-**Initial Estimate Total h**  
 [#31](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/31) - **5h**: Add ability for the connector to set Tags for user  
 [#32](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/32) - **3h**: Implement use of attach  
 [#33](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/33) - **8h**: Add ability to send media templates  
+# Iteration 4
+**Initial Estimate Total h**  
