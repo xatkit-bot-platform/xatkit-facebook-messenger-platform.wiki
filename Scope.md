@@ -37,5 +37,7 @@ The 3th iteration will focus on finishing work on the connector.
 [#32](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/32) - **3h**: Implement use of attach  
 [#33](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/33) - **8h**: Add ability to send media templates  
 [#45](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/45) - **5h**: Saving the user's profile picture link and name for the bot to use  
-# Iteration 4
+# Iteration 4  
+**Initial Estimate Total 15h**  
 The 4th iteration will focus on creating our [proof of concept bot](https://github.com/xatkit-bot-platform/labs-ut-bot/wiki/Scope).  
+[#46](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/46) - **15h**: Solving compatibility issues that arise when creating the crossplatform bot  
