@@ -1,6 +1,6 @@
 # Iteration 2
-**Initial Estimate Total 66h**  
-**Renewed Estimate Total 71h**  
+**Initial Estimate Total 76h**  
+**Renewed Estimate Total 81h**  
 [#10](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/10) - **3h**: Add verification for webhook post request  
 [#12](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/12) - **4h**: Implement ability to extract and keep track of users ID  
 [#13](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/13) - **2h**: Implement ability for the connector to receive raw text from message  
@@ -22,8 +22,8 @@
 [#43](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/43) - **5h**: The connector accepts reactions  
 [#44](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/44) - **4h**: Ability to add delay with typing shown  
 # Iteration 3
-**Initial Estimate Total 70h**  
-**Renewed Estimate Total 73h**  
+**Initial Estimate Total 89h**  
+**Renewed Estimate Total 92h**  
 The 3th iteration will focus on finishing work on the connector.  
 [#16](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/16) - **5h**: Make the connector recognize when someone writes on Facebook Wall  
 [#18](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/18) - **5h**: Add ability to send private replies  
@@ -37,6 +37,12 @@ The 3th iteration will focus on finishing work on the connector.
 [#32](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/32) - **3h**: Implement use of attach  
 [#33](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/33) - **8h**: Add ability to send media templates  
 [#45](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/45) - **5h**: Saving the user's profile picture link and name for the bot to use  
+[#47](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/47) - **4h**: Fix Bot being unable to respond to unreacts  
+[#48](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/48) - **5h**: Make the platform configureable when it comes to which messages' reactions are being converted to intents  
+[#49](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/49) - **6h**: Make the platform resend the message with increasing intervals when it fails to send a message  
+[#50](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/50) - **2h**: Make it configurable whether platform marks messages as seen  
+[#51](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/51) - **2h**: Make it configurable whether platform shows the typing animation or not
+
 # Iteration 4  
 **Initial Estimate Total 15h**  
 The 4th iteration will focus on creating our [proof of concept bot](https://github.com/xatkit-bot-platform/labs-ut-bot/wiki/Scope).  
