@@ -1,4 +1,4 @@
-# Release 1 [#52](https://github.com/xatkit-bot-platform/labs-ut-platform/pull/52)
+# [Release 1](https://github.com/xatkit-bot-platform/labs-ut-platform/releases/tag/0.1)
 _2nd iteration_
 ## Features:
 * The connector is able to connect Facebook and receive events.
