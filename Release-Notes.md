@@ -5,8 +5,8 @@ _2nd iteration_
     * The connector is able to receive `messages`.
     * The connector is able to receive `message_reactions`.
 * The connector validates events.
-* The connector can send messages with text.
-* The connector can send messages with attachments, using URLs.
+* The connector can send messages with Text.
+* The connector can send messages with Attachments, using URLs.
 * The connector can send messages with Sender Actions, which are able to mark messages and can be utilized to mimic typing.
 * The connector responds to Facebook Messenger with a `200OK` at the earliest possible moment.
 ## Bugs: 
