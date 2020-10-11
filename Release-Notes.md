@@ -1,4 +1,4 @@
-# Release 1 #52
+# Release 1 [#52](https://github.com/xatkit-bot-platform/labs-ut-platform/pull/52)
 _2nd iteration_
 ## Features:
 * The connector is able to connect Facebook and receive events.
@@ -13,6 +13,11 @@ _2nd iteration_
 * The connector can send messages with Attachments, using URLs.
 * The connector can send messages with Sender Actions, which are able to mark messages and can be utilized to mimic typing.
 * The connector responds to Facebook Messenger with a `200OK` at the earliest possible moment.
-* The connector can automatically set a message as `read`. This feature has to be enabled in the configuration. Currently it is still experimental (works, but throws exceptions, has to be fixed)
+* The connector can automatically set a message as seen. This feature has to be enabled in the configuration. Currently it is still experimental (works, but throws exceptions, has to be fixed)
 ## Bugs: 
 * [#41](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/41) SocketTimeoutException
+## Configuration properties
+`xatkit.messenger.handle_reactions` to enable `message_reactions` handling (false by default).
+xatkit.messenger.handle_deliveries to enable `message_deliveries` handling (false by default).
+xatkit.messenger.handle_read to enable `message_reads` handling (false by default).
+xatkit.messenger.auto_seen to automatically mark message as seen (false by default).
