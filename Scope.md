@@ -22,7 +22,7 @@
 [#43](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/43) - **5h**: The connector accepts reactions  
 [#44](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/44) - **4h**: Ability to add delay with typing shown  
 # Iteration 3
-**Initial Estimate Total 65h**  
+**Initial Estimate Total 70h**  
 The 3th iteration will focus on finishing work on the connector.  
 [#16](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/16) - **5h**: Make the connector recognize when someone writes on Facebook Wall  
 [#18](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/18) - **5h**: Add ability to send private replies  
@@ -35,5 +35,6 @@ The 3th iteration will focus on finishing work on the connector.
 [#31](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/31) - **5h**: Add ability for the connector to set Tags for user  
 [#32](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/32) - **3h**: Implement use of attach  
 [#33](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/33) - **8h**: Add ability to send media templates  
+[#45](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/45) - **5h**: Saving the user's profile picture link and name for the bot to use  
 # Iteration 4
 The 4th iteration will focus on creating our [proof of concept bot](https://github.com/xatkit-bot-platform/labs-ut-bot/wiki/Scope).  
