@@ -23,10 +23,11 @@
 [#44](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/44) - **4h**: Ability to add delay with typing shown  
 # Iteration 3
 **Initial Estimate Total 70h**  
+**Renewed Estimate Total 73h**  
 The 3th iteration will focus on finishing work on the connector.  
 [#16](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/16) - **5h**: Make the connector recognize when someone writes on Facebook Wall  
 [#18](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/18) - **5h**: Add ability to send private replies  
-[#20](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/18) - **5h**: Add ability to send files directly  
+[#20](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/18) - **8h**: Add ability to send files directly [Increased task time]  
 [#21](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/18) - **5h**: Add ability to send generic message templates to messenger  
 [#28](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/28) - **10h**: Add ability for the connector to see when rich messaging features are interacted with  
 [#29](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/29) - **4h**: Implement sending of one-time Notification  
