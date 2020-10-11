@@ -1,5 +1,6 @@
 ## Application Functionality
 * Our Facebook Messenger connector can receive and send different types of messages. 
+* [UC-1](https://github.com/xatkit-bot-platform/labs-ut-platform/wiki/Use-Cases#uc-1-reply-to-incoming-message) has been completed
 ## Continuous Integration
 * Continuous integration has been set up using Travis CI, which builds the platform connector, runs the tests and let's the team know if one of them does not pass. 
 ## [Detailed Requirements](https://github.com/xatkit-bot-platform/labs-ut-platform/wiki/Use-Cases)
