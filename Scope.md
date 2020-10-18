@@ -22,8 +22,8 @@
 [#43](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/43) - **5h**: The connector accepts reactions  
 [#44](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/44) - **4h**: Ability to add delay with typing shown  
 # Iteration 3
-**Initial Estimate Total 96h**  
-**Renewed Estimate Total 99h**  
+**Initial Estimate Total 105h**  
+**Renewed Estimate Total 108h**  
 The 3th iteration will focus on finishing work on the connector.  
 [#16](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/16) - **5h**: Make the connector recognize when someone writes on Facebook Wall  
 [#18](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/18) - **5h**: Add ability to send private replies  
@@ -44,6 +44,9 @@ The 3th iteration will focus on finishing work on the connector.
 [#51](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/51) - **2h**: Make it configurable whether platform shows the typing animation or not  
 [#53](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/53) - **5h**: Fix the automatic marking as seen throwing exceptions  
 [#54](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/54) - **2h**: Add documentation on how to install platform  
+[#55](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/55) - **5h**: Implement postbacks  
+[#56](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/56) - **2h**: Implement button template  
+[#57](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/57) - **2h**: Implement postback button  
 # Iteration 4  
 **Initial Estimate Total 15h**  
 The 4th iteration will focus on creating our [proof of concept bot](https://github.com/xatkit-bot-platform/labs-ut-bot/wiki/Scope).  
