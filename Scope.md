@@ -47,6 +47,7 @@ The 3th iteration will focus on finishing work on the connector.
 [#55](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/55) - **5h**: Implement postbacks  
 [#56](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/56) - **2h**: Implement button template  
 [#57](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/57) - **2h**: Implement postback button  
+[#58](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/58) - **2h**: Implement URL button  
 # Iteration 4  
 **Initial Estimate Total 15h**  
 The 4th iteration will focus on creating our [proof of concept bot](https://github.com/xatkit-bot-platform/labs-ut-bot/wiki/Scope).  
