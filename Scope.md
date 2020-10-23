@@ -51,7 +51,7 @@ The 3th iteration will focus on finishing main work on the connector.
 _[1] -> Due to the restraints of the Facebook validation process, a lot of issues were culled. Also the client requested us to  also present our proof of concept bot, so efforts have to be split between both this and the bot [project](https://github.com/xatkit-bot-platform/labs-ut-bot/wiki/Scope)_
 # Iteration 4  
 **Initial Estimate Total 15h**  
-**1. Renewed Estimate Total 25h**  
+**2. Renewed Estimate Total 25h**  
 The 4th iteration will focus more on improving our [proof of concept bot](https://github.com/xatkit-bot-platform/labs-ut-bot/wiki/Scope) and responding to the client's review of the platform.  
 [#46](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/46) - **15h**: Solving compatibility issues that arise when creating the crossplatform bot  
 [#34](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/34) - **10h**: Test non functional requirements  
