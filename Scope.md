@@ -23,20 +23,21 @@
 [#44](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/44) - **4h**: Ability to add delay with typing shown  
 # Iteration 3
 **Initial Estimate Total 100h**  
-**Renewed Estimate Total 103h**  
-The 3th iteration will focus on finishing work on the connector.  
-[#16](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/16) - **5h**: Make the connector recognize when someone writes on Facebook Wall  
-[#18](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/18) - **5h**: Add ability to send private replies  
+**1. Renewed Estimate Total 103h**  
+**2. Renewed Estimate Total 64h [1]**  
+The 3th iteration will focus on finishing main work on the connector.  
+~~[#16](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/16) - **5h**: Make the connector recognize when someone writes on Facebook Wall~~  
+~~[#18](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/18) - **5h**: Add ability to send private replies~~  
 [#20](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/18) - **8h**: Add ability to send files directly [Increased task time]  
 [#21](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/18) - **5h**: Add ability to send generic message templates to messenger  
 [#28](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/28) - **10h**: Add ability for the connector to see when rich messaging features are interacted with  
-[#29](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/29) - **4h**: Implement sending of one-time Notification  
-[#30](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/30) - **5h**: Implement sending messages using the Facebook Tag system  
-[#34](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/34) - **10h**: Test non functional requirements  
-[#31](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/31) - **5h**: Add ability for the connector to set Tags for user  
+~~[#29](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/29) - **4h**: Implement sending of one-time Notification~~  
+~~[#30](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/30) - **5h**: Implement sending messages using the Facebook Tag system~~  
+~~[#34](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/34) - **10h**: Test non functional requirements~~ [Moved to Iter 4]  
+~~[#31](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/31) - **5h**: Add ability for the connector to set Tags for user~~  
 [#32](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/32) - **3h**: Implement use of attach  
 [#33](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/33) - **8h**: Add ability to send media templates  
-[#45](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/45) - **5h**: Saving the user's profile picture link and name for the bot to use  
+~~[#45](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/45) - **5h**: Saving the user's profile picture link and name for the bot to use~~  
 [#47](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/47) - **4h**: Fix Bot being unable to respond to unreacts  
 [#48](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/48) - **5h**: Make the platform configureable when it comes to which messages' reactions are being converted to intents  
 [#49](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/49) - **6h**: Make the platform resend the message with increasing intervals when it fails to send a message  
@@ -47,7 +48,10 @@ The 3th iteration will focus on finishing work on the connector.
 [#56](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/56) - **2h**: Implement button template  
 [#57](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/57) - **2h**: Implement postback button  
 [#58](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/58) - **2h**: Implement URL button  
+_[1] -> Due to the restraints of the Facebook validation process, a lot of issues were culled. Also the client requested us to  also present our proof of concept bot, so efforts have to be split between both this and the bot [project](https://github.com/xatkit-bot-platform/labs-ut-bot/wiki/Scope)_
 # Iteration 4  
 **Initial Estimate Total 15h**  
-The 4th iteration will focus on creating our [proof of concept bot](https://github.com/xatkit-bot-platform/labs-ut-bot/wiki/Scope).  
+**1. Renewed Estimate Total 25h**  
+The 4th iteration will focus more on improving our [proof of concept bot](https://github.com/xatkit-bot-platform/labs-ut-bot/wiki/Scope) and responding to the client's review of the platform.  
 [#46](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/46) - **15h**: Solving compatibility issues that arise when creating the crossplatform bot  
+[#34](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/34) - **10h**: Test non functional requirements  
