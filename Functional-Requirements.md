@@ -14,20 +14,20 @@
 1. The connector is able to handle multiple sessions at the same time. [UC-1](https://github.com/xatkit-bot-platform/labs-ut-platform/wiki/Use-Cases#uc-1-reply-to-incoming-message)  
     1. The connector creates a new session for every incoming connection. 
 1. The connector receives events from Facebook Messenger. 
-    1. The connector extracts and keeps track of sender IDs.  [UC-1](https://github.com/xatkit-bot-platform/labs-ut-platform/wiki/Use-Cases#uc-1-reply-to-incoming-message)∅
-          1. The connector also implements reading additional information about the sender's, like their name and their profile picture. _∅ [Removed due to feature requiring validation (from Facebook) and platform requiring memory and mapping]_
+    1. _[REMOVED]_ The connector extracts and keeps track of sender IDs.  [UC-1](https://github.com/xatkit-bot-platform/labs-ut-platform/wiki/Use-Cases#uc-1-reply-to-incoming-message)
+          1.  _[REMOVED]_ The connector also implements reading additional information about the sender's, like their name and their profile picture. _[Removed due to feature requiring validation (from Facebook) and platform requiring memory and mapping]_
     1. The connector is able to receive raw text. [UC-1](https://github.com/xatkit-bot-platform/labs-ut-platform/wiki/Use-Cases#uc-1-reply-to-incoming-message)
     1. The connector accepts message reactions.
     1. The connector sees if a message is read.
-    1. The connector is able to see when rich messaging features are interacted with. ('postback' button _, 'get started' button, 'persistent menu'_ ) _[Only postback button will be implemented due to other features not being implemented]_
+    1. _[ALTERED]_ The connector is able to see when rich messaging features are interacted with. ('postback' button _, 'get started' button, 'persistent menu'_ ) _[Only postback button will be implemented due to other features not being implemented]_
     1. The connector handles the message delivery process.
-    1. The connector sees if someone writes on its Facebook page. ∅ _[Removed due to this feature requiring the feed webhook which in turn requires validation, which due to DAVID19 is difficult]_
+    1.  _[REMOVED]_ The connector sees if someone writes on its Facebook page. _[Removed due to this feature requiring the feed webhook which in turn requires Facebook's validation, which due to DAVID19 is made even more difficult]_
 1. The connector handles sending messages to Facebook [UC-1](https://github.com/xatkit-bot-platform/labs-ut-platform/wiki/Use-Cases#uc-1-reply-to-incoming-message)
     1. The connector can send standard messages 
-    1. The connector can send one-time Notification ∅ _[Removed due to the system requiring your page to request validation]_
-    1. The connector can send Private replies. ∅ _[Removed due to the Private replies requiring the page feed webhook (that gives private replies the required ID to respond to)]_
-    1. The connector can send messages using the Facebook Tag system ∅
-        1. The connector can set Tags for user ∅ _[Removed due to the Tag system requiring long term memory]_
+    1.  _[REMOVED]_ The connector can send one-time Notification _[Removed due to the system requiring your page to request validation]_
+    1.  _[REMOVED]_ The connector can send Private replies. _[Removed due to the Private replies requiring the page feed webhook (that gives private replies the required ID to respond to)]_
+    1.  _[REMOVED]_ The connector can send messages using the Facebook Tag system.
+        1. _[REMOVED]_ The connector can set Tags for user _[Removed due to the Tag system requiring long term memory]_
     1. The connector can attach multimedia to messages. (audio, images, videos, files)
         1. The connector can send embeds using an URL.
         1. The connector can send files directly from its server.
@@ -35,6 +35,6 @@
         1. The connector can send Message Templates to Facebook Messenger. 
         1. The connector can send generic templates. [UC-2](https://github.com/xatkit-bot-platform/labs-ut-platform/wiki/Use-Cases#uc-2-sending-a-template-to-every-person-upon-receiving-events-from-other-platform)
         1. The connector can send media templates.
-        1. The connector can send button templates. _[Added as it increases the interactability of the bot]_
+        1. _[ADDED]_ The connector can send button templates. _[Added as it increases the interactability of the bot]_
         1. The connector can send media using attachment_id.
         1. The connector can send media using Facebook URL.
