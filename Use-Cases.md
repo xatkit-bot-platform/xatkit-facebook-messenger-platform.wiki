@@ -20,15 +20,15 @@ Developer
 
 
 
-## UC-2: Sending standard templates upon receiving events from another platform  
+## UC-2a: Sending standard templates upon receiving events from another platform  
 **Preconditions:**  
-User has a Facebook Developer account, a Facebook Messenger app, a webhook app, and an URL to connect it through. The app is already authenticated (UC-3).  The connector already has at least one active session.
+User has a Facebook Developer account, a Facebook Messenger app, a webhook app, and an URL to connect it through. The app is already authenticated (UC-3).  The connector already has at least one active session. User has some other platform that has events.  
 **Primary actor:**  
 Developer  
 **Main scenario:**  
 1. The developer uses methods provided by Xatkit Core to program their bot to receive events from another platform and to keep track of the state (defined according to the standard template) any given session is in. The state determines how their bot reacts.
 1. The developer runs the programme.
-1. The bot receives an event from the other platform and, if an individual is in a state waiting for a standard template, asks the connector for it. If multiple individuals are the in the same state, waiting for the standard template, they will all receive it at once.
+1. The bot receives an event from the other platform and, if an individual is in a state waiting for a standard template, asks the connector for it. If multiple individuals are in the same state, waiting for the standard template, they will all receive it at once.
 1. The connector takes the developer's standard template and transforms it into a JSON and sends it to Facebook Messenger and waits for a response.
 1. Upon receiving confirmation, the connector returns to the 'READY' state.  
 
@@ -37,6 +37,18 @@ Developer
 1. The developer's defined standard template is not accepted for any reason. The connector will receive an error code from Facebook Messenger and log the incident.
 1. The connector loses connection and can't send the message. It will then try to send the message again 3 times with increasing intervals. Upon further failure, the issue will be logged.
 
+## UC-2b: Send message to another platform when something happens in Messenger 
+_[ADDED DUE TO CLIENT WANTING MESSENGER -> OTHER PLATFORMS DIRECTIONAL  BOT FIRST]_  
+_[2a and 2b are different use cases in essence]_  
+**Preconditions:**  
+User has a Facebook Developer account, a Facebook Messenger app, a webhook app, and an URL to connect it through. The app is already authenticated (UC-3).  The connector already has at least one active session. User has another platform to which he can send messages.  
+**Primary actor:**  
+Developer  
+**Main scenario:**  
+1. The developer uses methods provided by Xatkit Core to program their bot to receive events / intents from Messenger and to keep track of the state (defined according to the standard template) any given session is in. The state determines how their bot reacts.
+1. The developer runs the programme.
+1. The platform receives an event / intent from Messenger and sends it to the bot. If the intent leads the bot to a state of sending messages to another platform, that platform's connector will take care of it.
+1. Upon receiving confirmation, the connector returns to the 'READY' state.  
 
 
 ## Subroutine UC-3: Authentication
