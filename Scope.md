@@ -1,6 +1,6 @@
 # Iteration 2
 **Initial Estimate Total 76h**  
-**Renewed Estimate Total 81h**  
+**Renewed Estimate Total 77h**  
 [#10](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/10) - **3h**: Add verification for webhook post request  
 [#12](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/12) - **4h**: Implement ability to extract and keep track of users ID  
 [#13](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/13) - **2h**: Implement ability for the connector to receive raw text from message  
@@ -11,7 +11,7 @@
 [#22](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/18) - **8h**: Research technologies for testing  
 [#23](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/23) - **4h**: Integrate TravisCI to project  
 [#24](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/24) - **4h**: Integrate Codacy to project  
-[#25](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/25) - **4h**: Integrate Codecov to project  
+~~[#25](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/25) - **4h**: Integrate Codecov to project~~ Check the issue closing message  
 [#26](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/26) - **4h**: Have all members download and install checkstyle  
 [#27](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/27) - **4h**: Have all members get a Facebook Developers account and set up development bot slot  
 [#35](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/35) - **2h**: Create a basic message receiver for demo purposes  
@@ -24,7 +24,8 @@
 # Iteration 3
 **Initial Estimate Total 100h**  
 **1. Renewed Estimate Total 103h**  
-**2. Renewed Estimate Total 64h [1]**  
+**2. Renewed Estimate Total 64h [1]**
+**2. Renewed Estimate Total 59h [1]**  
 The 3th iteration will focus on finishing main work on the connector.  
 ~~[#16](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/16) - **5h**: Make the connector recognize when someone writes on Facebook Wall~~  
 ~~[#18](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/18) - **5h**: Add ability to send private replies~~  
@@ -39,7 +40,7 @@ The 3th iteration will focus on finishing main work on the connector.
 [#33](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/33) - **8h**: Add ability to send media templates  
 ~~[#45](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/45) - **5h**: Saving the user's profile picture link and name for the bot to use~~  
 [#47](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/47) - **4h**: Fix Bot being unable to respond to unreacts  
-[#48](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/48) - **5h**: Make the platform configureable when it comes to which messages' reactions are being converted to intents  
+~~[#48](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/48) - **5h**: Make the platform configureable when it comes to which messages' reactions are being converted to intents~~  
 [#49](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/49) - **6h**: Make the platform resend the message with increasing intervals when it fails to send a message  
 [#50](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/50) - **2h**: Make it configurable whether platform marks messages as seen  
 [#51](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/51) - **2h**: Make it configurable whether platform shows the typing animation or not  
@@ -48,7 +49,8 @@ The 3th iteration will focus on finishing main work on the connector.
 [#56](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/56) - **2h**: Implement button template  
 [#57](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/57) - **2h**: Implement postback button  
 [#58](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/58) - **2h**: Implement URL button  
-_[1] -> Due to the restraints of the Facebook validation process, a lot of issues were culled. Also the client requested us to  also present our proof of concept bot, so efforts have to be split between both this and the bot [project](https://github.com/xatkit-bot-platform/labs-ut-bot/wiki/Scope)_
+_[1] -> Due to the restraints of the Facebook validation process, a lot of issues were culled. Also the client requested us to  also present our proof of concept bot, so efforts have to be split between both this and the bot [project](https://github.com/xatkit-bot-platform/labs-ut-bot/wiki/Scope)_  
+_[2] -> Read the closing  message of the [issue](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/48)_  
 # Iteration 4  
 **Initial Estimate Total 15h**  
 **2. Renewed Estimate Total 25h**  
