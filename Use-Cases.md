@@ -7,14 +7,13 @@ Developer
 1. The developer sends a message to the bot through Facebook Messenger.
     1. The message includes a text.
     2. Or it included an attachment instead. 
+    3. Optionally it can also respond to the message with a Sender Action, marking the message as seen and / or setting the typing animation on for a set amount of time
 1. The connector takes care of receiving the message and confirming to Facebook that the message has been received.
 1. The connector creates a new session for this specific user (in this case developer)
 1. The developer now uses the methods provided by Xatkit Core and the connector to creature conversational logic. The sausage-making is hidden from the developer.
 1. The connector takes the developer's programmed reply and sends it back to the Facebook Messenger app. The connector checks whether Facebook has received the message.
-1. The connector returns to the state where it waits for a message -- 'READY'.  
 
 **Alternative scenarios:**  
-1. The connector is sent a message before it returns to its 'READY' state.
 1. The connector loses connection and can't send the message. It will then try to send the message again 3 times with increasing intervals. Upon further failure, the issue will be logged.
 
 
@@ -30,10 +29,8 @@ Developer
 1. The developer runs the programme.
 1. The bot receives an event from the other platform and, if an individual is in a state waiting for a standard template, asks the connector for it. If multiple individuals are in the same state, waiting for the standard template, they will all receive it at once.
 1. The connector takes the developer's standard template and transforms it into a JSON and sends it to Facebook Messenger and waits for a response.
-1. Upon receiving confirmation, the connector returns to the 'READY' state.  
 
 **Alternative scenarios:**  
-1. The connector is sent a message before it returns to its 'READY' state. Xatkit Core takes care of how several messages in a row should be handled.
 1. The developer's defined standard template is not accepted for any reason. The connector will receive an error code from Facebook Messenger and log the incident.
 1. The connector loses connection and can't send the message. It will then try to send the message again 3 times with increasing intervals. Upon further failure, the issue will be logged.
 
@@ -46,9 +43,9 @@ User has a Facebook Developer account, a Facebook Messenger app, a webhook app, 
 Developer  
 **Main scenario:**  
 1. The developer uses methods provided by Xatkit Core to program their bot to receive events / intents from Messenger and to keep track of the state (defined according to the standard template) any given session is in. The state determines how their bot reacts.
+    1. The events could come from the user pressing postback buttons / using reactions or alternatively intents from the same postback buttons / using reactions
 1. The developer runs the programme.
 1. The platform receives an event / intent from Messenger and sends it to the bot. If the intent leads the bot to a state of sending messages to another platform, that platform's connector will take care of it.
-1. Upon receiving confirmation, the connector returns to the 'READY' state.  
 
 
 ## Subroutine UC-3: Authentication
