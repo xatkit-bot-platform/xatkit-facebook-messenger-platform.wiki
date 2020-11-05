@@ -38,7 +38,7 @@
         1. _[ADDED]_ The connector can send button templates. _[Added as it increases the interactability of the bot]_
         1. The connector can send media using attachment_id.
         1. The connector can send media using Facebook URL.
-1. The connector can send Sender Actions (typing on + typing off + mark seen).
+1. The connector can send Sender Actions (typing on + typing off + mark seen). [UC-1](https://github.com/xatkit-bot-platform/labs-ut-platform/wiki/Use-Cases#uc-1-reply-to-incoming-message)
     1. How they are used is configurable by the developer
 1. The connector can recognize postbacks and reacts as events instead of intents
     1. Which system is used is configurable by the developer
