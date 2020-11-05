@@ -19,7 +19,7 @@
     1. The connector is able to receive raw text. [UC-1](https://github.com/xatkit-bot-platform/labs-ut-platform/wiki/Use-Cases#uc-1-reply-to-incoming-message)
     1. The connector accepts message reactions.
     1. The connector sees if a message is read.
-    1. _[ALTERED]_ The connector is able to see when rich messaging features are interacted with. ('postback' button _, 'get started' button, 'persistent menu'_ ) _[Only postback button will be implemented due to other features not being implemented]_
+    1. _[ALTERED]_ The connector is able to see when rich messaging features are interacted with. ('postback' button _, 'get started' button, 'persistent menu'_ ) _[Only postback button will be implemented due to other features not being implemented (due to Facebook validation)]_
     1. The connector handles the message delivery process.
     1.  _[REMOVED]_ The connector sees if someone writes on its Facebook page. _[Removed due to this feature requiring the feed webhook which in turn requires Facebook's validation, which due to DAVID19 is made even more difficult]_
 1. The connector handles sending messages to Facebook [UC-1](https://github.com/xatkit-bot-platform/labs-ut-platform/wiki/Use-Cases#uc-1-reply-to-incoming-message)
