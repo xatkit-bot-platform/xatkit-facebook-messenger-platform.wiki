@@ -24,8 +24,8 @@
 # Iteration 3
 **Initial Estimate Total 100h**  
 **1. Renewed Estimate Total 103h**  
-**2. Renewed Estimate Total 64h [1]**
-**2. Renewed Estimate Total 59h [1]**  
+**2. Renewed Estimate Total 64h [1]**  
+**3. Renewed Estimate Total 59.5h [2]**  
 The 3th iteration will focus on finishing main work on the connector.  
 ~~[#16](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/16) - **5h**: Make the connector recognize when someone writes on Facebook Wall~~  
 ~~[#18](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/18) - **5h**: Add ability to send private replies~~  
@@ -49,11 +49,13 @@ The 3th iteration will focus on finishing main work on the connector.
 [#56](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/56) - **2h**: Implement button template  
 [#57](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/57) - **2h**: Implement postback button  
 [#58](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/58) - **2h**: Implement URL button  
+[#59](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/59) - **0.5h**: Change the repo name   
 _[1] -> Due to the restraints of the Facebook validation process, a lot of issues were culled. Also the client requested us to  also present our proof of concept bot, so efforts have to be split between both this and the bot [project](https://github.com/xatkit-bot-platform/labs-ut-bot/wiki/Scope)_  
 _[2] -> Read the closing  message of the [issue](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/48)_  
 # Iteration 4  
 **Initial Estimate Total 15h**  
-**2. Renewed Estimate Total 25h**  
-The 4th iteration will focus more on improving our [proof of concept bot](https://github.com/xatkit-bot-platform/labs-ut-bot/wiki/Scope) and responding to the client's review of the platform.  
+**1. Renewed Estimate Total 30h**  
+The 4th iteration will focus more on improving our [proof of concept bot](https://github.com/xatkit-bot-platform/labs-ut-bot/wiki/Scope) and responding to the client's review of the platform, while adding documentation for platform features.  
+[#60](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/60) - **5h**: Add documentation on how to use platform (including the template usage)  
 [#46](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/46) - **15h**: Solving compatibility issues that arise when creating the crossplatform bot  
 [#34](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/34) - **10h**: Test non functional requirements  
