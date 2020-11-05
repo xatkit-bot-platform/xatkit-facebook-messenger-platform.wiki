@@ -40,5 +40,5 @@
         1. The connector can send media using Facebook URL.
 1. The connector can send Sender Actions (typing on + typing off + mark seen). [UC-1](https://github.com/xatkit-bot-platform/labs-ut-platform/wiki/Use-Cases#uc-1-reply-to-incoming-message)
     1. How they are used is configurable by the developer
-1. The connector can recognize postbacks and reacts as events instead of intents
+1. The connector can recognize postbacks and reacts as events instead of intents.  [UC-2b](https://github.com/xatkit-bot-platform/labs-ut-platform/wiki/Use-Cases#uc-2b-send-message-to-another-platform-when-something-happens-in-messenger)
     1. Which system is used is configurable by the developer
