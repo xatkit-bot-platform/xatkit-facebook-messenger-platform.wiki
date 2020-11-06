@@ -7,6 +7,6 @@
 ## [Detailed Requirements](https://github.com/xatkit-bot-platform/xatkit-facebook-messenger-platform/wiki/Use-Cases)
 ## Scope
 * [Iteration 3 tasks.](https://github.com/xatkit-bot-platform/xatkit-messenger-bot-examples/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iteration+3%22)
-* [Iteration 4 tasks.](https://github.com/xatkit-bot-platform/labs-ut-platform/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iteration+4%22)
+* [Iteration 4 tasks.](https://github.com/xatkit-bot-platform/xatkit-messenger-bot-examples/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iteration+4%22)
 ## [Release Notes](https://github.com/xatkit-bot-platform/xatkit-facebook-messenger-platform/wiki/Release-Notes#release-2)
 ## Release Tag
