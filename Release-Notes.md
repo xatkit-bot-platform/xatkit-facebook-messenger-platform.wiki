@@ -22,3 +22,26 @@ _2nd iteration_
 * `xatkit.messenger.handle_deliveries` to enable `message_deliveries` handling (false by default).
 * `xatkit.messenger.handle_read` to enable `message_reads` handling (false by default).
 * `xatkit.messenger.auto_seen` to automatically mark message as seen (false by default).
+
+# Release 2
+_3rd iteration_
+## Features:
+* The connector is now able to able to receive `messaging_postbacks` and `message_reactions` as events .
+    * The connector is able to receive `message_reads` (has to be enabled in the configuration).
+    * The connector is able to receive `message_deliveries` (has to be enabled in the configuration).
+* The connector is now able to receive `messaging_postbacks` as intents (has to be enabled in the configuration).
+* The connector can now automatically send out the SenderAction with `mark_seen` (has to be enabled in the configuration).
+* The connector can send messages with Templates in attachments.
+    * Templates can be Generic Message Templates
+    * Templates can be Button Templates.
+    * Templates can be Media Templates.
+    * Templates also implement URL buttons and postback buttons.
+* The connector can send messages with Attachments, using local files.
+* Renamed the repo to _xatkit-facebook-messenger-platform_.
+* There is now documentation that assist in installing the connector and a bot with examples on how to use the connector's features.
+## Configuration properties
+* `xatkit.messenger.intent_from_postback` to handle `messaging_postbacks` as intents instead of events (false by default).
+* `xatkit.messenger.intent_from_reaction` to handle `message_reactions` as intents instead of events (false by default).
+* `use_reaction_text` to use the reaction string to create intents instead of emojis on reactions (false by default).
+* `use_title_text` to use the title string to create intents instead of payloads on postbacks (false by default).
+* `xatkit.messenger.auto_seen` to automatically marks messages as seen by sending out a SenderAction.
