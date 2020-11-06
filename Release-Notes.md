@@ -42,6 +42,6 @@ _3rd iteration_
 ## Configuration properties
 * `xatkit.messenger.intent_from_postback` to handle `messaging_postbacks` as intents instead of events (false by default).
 * `xatkit.messenger.intent_from_reaction` to handle `message_reactions` as intents instead of events (false by default).
+* `xatkit.messenger.auto_seen` to automatically marks messages as seen by sending out a SenderAction.
 * `use_reaction_text` to use the reaction string to create intents instead of emojis on reactions (false by default).
 * `use_title_text` to use the title string to create intents instead of payloads on postbacks (false by default).
-* `xatkit.messenger.auto_seen` to automatically marks messages as seen by sending out a SenderAction.
