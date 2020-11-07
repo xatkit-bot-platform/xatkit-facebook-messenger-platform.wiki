@@ -5,7 +5,7 @@ Project members:
 * Marc David (MarcDavid99)
 * Frederik Raud (Raud0)
 ## Iterations
-This project was made in the context of student software development course. 
+This project was made in the context of a student software development course in the University of Tartu Institute of Computer Science. 
 * [1st Iteration](https://github.com/xatkit-bot-platform/labs-ut-platform/wiki/1st-Iteration)  
 * [2nd Iteration](https://github.com/xatkit-bot-platform/labs-ut-platform/wiki/2nd-Iteration)  
 * [3rd Iteration](https://github.com/xatkit-bot-platform/labs-ut-platform/wiki/3rd-Iteration)  
