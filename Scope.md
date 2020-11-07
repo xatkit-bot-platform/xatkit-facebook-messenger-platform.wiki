@@ -62,4 +62,4 @@ The 4th iteration will focus more on improving our [proof of concept bot](https:
 [#61](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/61) - **10h**: Prepare the project for the handoff  
 [#62](https://github.com/xatkit-bot-platform/xatkit-facebook-messenger-platform/issues/62) - **15h**: Respond to the peer-review and make improvements based on noted faults  
 [#63](https://github.com/xatkit-bot-platform/xatkit-facebook-messenger-platform/issues/63) - **5h**: Add some default Templates  
-[#64](https://github.com/xatkit-bot-platform/xatkit-facebook-messenger-platform/issues/64) - **5h**: Remove the need to use InstanceOf in bot logic when getting information from a Response  
+[#64](https://github.com/xatkit-bot-platform/xatkit-facebook-messenger-platform/issues/64) - **5h**: Remove the need to use instanceOf in bot logic when getting information from a Response  
