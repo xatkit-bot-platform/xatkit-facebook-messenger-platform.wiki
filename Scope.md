@@ -54,10 +54,12 @@ _[1] -> Due to the restraints of the Facebook validation process, a lot of issue
 _[2] -> Read the closing  message of the [issue](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/48)_  
 # Iteration 4  
 **Initial Estimate Total 15h**  
-**1. Renewed Estimate Total 55h**  
+**1. Renewed Estimate Total 65h**  
 The 4th iteration will focus more on improving our [proof of concept bot](https://github.com/xatkit-bot-platform/labs-ut-bot/wiki/Scope) and responding to the client's review of the platform, while adding documentation for platform features.  
 [#60](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/60) - **5h**: Add documentation on how to use platform (including the template usage)  
 [#46](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/46) - **15h**: Solving compatibility issues that arise when creating the crossplatform bot  
 [#34](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/34) - **10h**: Test non functional requirements  
 [#61](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/61) - **10h**: Prepare the project for the handoff  
 [#62](https://github.com/xatkit-bot-platform/xatkit-facebook-messenger-platform/issues/62) - **15h**: Respond to the peer-review and make improvements based on noted faults  
+[#63](https://github.com/xatkit-bot-platform/xatkit-facebook-messenger-platform/issues/63) - **5h**: Add some default Templates  
+[#64](https://github.com/xatkit-bot-platform/xatkit-facebook-messenger-platform/issues/64) - **5h**: Remove the need to use InstanceOf in bot logic when getting information from a Response  
