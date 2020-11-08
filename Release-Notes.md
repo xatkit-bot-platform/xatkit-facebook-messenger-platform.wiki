@@ -23,7 +23,7 @@ _2nd iteration_
 * `xatkit.messenger.handle_read` to enable `message_reads` handling (false by default).
 * `xatkit.messenger.auto_seen` to automatically mark message as seen (false by default).
 
-# Release 2
+# [Release 2](https://github.com/xatkit-bot-platform/labs-ut-platform/releases/tag/1.0)
 _3rd iteration_
 ## Features:
 * The connector is now able to able to receive `messaging_postbacks` and `message_reactions` as events .
