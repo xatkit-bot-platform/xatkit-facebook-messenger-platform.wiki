@@ -38,6 +38,9 @@ _3rd iteration_
 * The connector can send messages with Attachments, using local files.
 * Renamed the repo to _xatkit-facebook-messenger-platform_.
 * There is now documentation that assist in installing the connector and a bot with examples on how to use the connector's features.
+## Bug fixes: 
+* [#41](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/41) SocketTimeoutException (Won't be worked on, as it does not affect the program in a noticably negative way)
+* [#53](https://github.com/xatkit-bot-platform/labs-ut-platform/issues/53) Automatic mark as seen throws exceptions
 ## Configuration properties
 * `xatkit.messenger.intent_from_postback` to handle `messaging_postbacks` as intents instead of events (false by default).
 * `xatkit.messenger.intent_from_reaction` to handle `message_reactions` as intents instead of events (false by default).
