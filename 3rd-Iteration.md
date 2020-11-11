@@ -3,7 +3,7 @@
 *  The page is currently not published, so if you want to check it out, contact us on Slack, so we can give you access. 
 ## Continuous Integration
 * Continuous integration has been set up using Travis CI.
-* Travis deploys the bot and the platform on a server, runs the unit tests and then runs the system tests.
+* Travis deploys the bot and the platform on a server, runs the unit tests and then runs the [system tests](https://github.com/xatkit-bot-platform/xatkit-facebook-messenger-platform/wiki/System-Testing-the-Platform).
 ## [Detailed Requirements](https://github.com/xatkit-bot-platform/xatkit-facebook-messenger-platform/wiki/Use-Cases)
 ## Scope
 * [Iteration 3 tasks.](https://github.com/xatkit-bot-platform/xatkit-messenger-bot-examples/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iteration+3%22)
