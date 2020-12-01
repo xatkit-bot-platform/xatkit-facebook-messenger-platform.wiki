@@ -5,7 +5,7 @@ For development, we will use IntelliJ IDEA Ultimate. For testing the quality of 
 ## List of Requirements
 1. The code will be be clean and maintainable. This will be checked by the Xatkit developers. [UC-5](https://github.com/xatkit-bot-platform/labs-ut-platform/wiki/Use-Cases#uc-5-extending-and-repairing-the-connector)
     1. We will adhere to [Checkstyle's coding standards](https://checkstyle.sourceforge.io/). Code quality will be checked by Codacy in continuous integration, for which our rating goal will be an A.
-    1. We will strive for 100% code coverage, which we will check using Codecov.
+    1. We will strive for 100% code coverage, which we will check using Codecov. **[REMOVED due to Codecov not working for an organisation's subproject and due to the difficulty  of writing automated tests for outgoing messages]**
 1. The connector will be able to handle connection issues. We will test this by attempting to send messages over an intentionally broken connection. [UC-1 Alternative Scenario](https://github.com/xatkit-bot-platform/labs-ut-platform/wiki/Use-Cases#uc-1-reply-to-incoming-message)
     1. A Xatkit standard is to resend the last message 3 times with increasing delays if there is no response.
 1. The connector takes care of validating web-hook events. This is tested by sending fake web-hook events to the connector and seeing whether it notices.
