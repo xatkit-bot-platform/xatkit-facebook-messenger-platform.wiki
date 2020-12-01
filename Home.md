@@ -11,7 +11,7 @@ This project was made in the context of a student software development course in
 * [3rd Iteration](https://github.com/xatkit-bot-platform/labs-ut-platform/wiki/3rd-Iteration)  
 * [4th Iteration](https://github.com/xatkit-bot-platform/labs-ut-platform/wiki/4th-Iteration)  
 ## How to Use this Connector
-* [Example Bots](https://github.com/xatkit-bot-platform/xatkit-messenger-bot-examples/wiki/Setting-up-Facebook-Messenger-platform-and-bot)
+* [Setting Up Messenger Platform and Example Bot](https://github.com/xatkit-bot-platform/xatkit-messenger-bot-examples/wiki/Setting-up-Facebook-Messenger-platform-and-bot)
 
 ## Peer Review and Peer Review response
 * [Peer Review](https://github.com/xatkit-bot-platform/xatkit-facebook-messenger-platform/wiki/Peer-Review)
