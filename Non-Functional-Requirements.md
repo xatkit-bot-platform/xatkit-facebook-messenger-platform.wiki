@@ -10,3 +10,24 @@ For development, we will use IntelliJ IDEA Ultimate. For testing the quality of 
     1. A Xatkit standard is to resend the last message 3 times with increasing delays if there is no response.
 1. The connector takes care of validating web-hook events. This is tested by sending fake web-hook events to the connector and seeing whether it notices.
 1. The connector will be secured against injections and spoofs. This is tested by mocking the connector and attempting to use common attacks on it.
+
+## Detailed testing description  
+### The connector will be able to handle connection issues. We will test this by attempting to send messages over an intentionally broken connection.  
+This issue was tested just as described in the title:
+1. We first used a working platform and bot (HelperBotDesktop) to verify our bot to Facebook (as Facebook requires the webhooks to be verified by exchanging keys upon first contact)
+2. We then stopped running the bot (which does not break the webhook verification in Facebook).
+3. We then edited our platform's SEND_API_URL variable, to send outgoing events and intents instead of the Facebook API URL to a nonexisting URL
+4. We then restarted the bot with the altered platform
+5. We then sent a variety of messages to the bot on Messenger ("How are you", "Random text" and "GenericTemplate", "File").
+6. We then checked the logs to see what happened inside the platform.
+7. According to the  logs, the platform receives the message and makes a fitting intent from it. Then the bot has the platform send a POST request to SEND_API_URL (which is a nonexisting URL).
+8. After 10000 ms the platform stops trying to connect a socket to the given URL and returns a ConnectTimeoutException.
+9. The platform  then tries to for the first time resend the POST request (500 ms delay)
+10. Step 8 repeats
+11. The platform tries to send it again for the 2. time (1000 ms delay)
+12. Step 8 repeats
+13. THe platform tries to send it for the last time (1500 ms delay)
+14. Step 8 repeats
+15. The platform stops trying to send the request and instead just logs the error of ConnectTimeoutException and throws the error, allowing the rest of the code to handle it how it wants.  
+  
+**This is according to plan, as the platform sent the message 3 times with increasing intervals and the outcome is returned for the rest of the code to use**
