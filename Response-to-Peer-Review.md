@@ -6,7 +6,7 @@
 
 ```Code contains some comments that helps to understand from our side. However, some code blocks would need more comments.```
 
-* We have added more comments and Javadoc documentation. Also, we have added additional documentation on how to use the platform for development via the readme.
+* We have added more comments and Javadoc documentation. Also, we have added additional documentation on how to use the platform for development via the readme. [See Issue1.](https://github.com/xatkit-bot-platform/xatkit-facebook-messenger-platform/issues/60) [See Issue2.](https://github.com/xatkit-bot-platform/xatkit-facebook-messenger-platform/issues/61)
 
 ### Issues that we have not changed:
 
