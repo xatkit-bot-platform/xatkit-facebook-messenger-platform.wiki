@@ -1,3 +1,4 @@
+##  Still WIP
 ## Application
 * The application now sits on a server and can be accessed through a [Facebook Page](https://www.facebook.com/Tutkit-bot-100920785122062).
 * The page is currently not published, so if you want to check it out, contact us on Slack, so we can give you access. 
