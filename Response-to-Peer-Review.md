@@ -12,6 +12,6 @@
 
 ```In MessengerIntentProviderTestUtils.java file, another approach of composing string values with defined variables would be better and more concise```
 
-* We felt that the effort needed to improve that part of the test would not have been worth it for the small result.
+* We felt that the effort needed to improve that part of the test would not have been worth it for the small result, as it would only help read a small part of testing and for creating a JSON file nesting is needed anyway.
 
 **Thank you to the "Freshmen mentoring course" project team for the peer review!**
