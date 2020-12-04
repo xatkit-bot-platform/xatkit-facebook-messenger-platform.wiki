@@ -2,7 +2,7 @@
 
 ```Used nested try-catch block in MessageReply.java. In some cases it could make sense. But I believe that this pattern (or antipattern) is avoidable.```
 
-* The structure of that class has been changed.
+* The structure of that class has been changed. [See Issue.](https://github.com/xatkit-bot-platform/xatkit-facebook-messenger-platform/issues/65)
 
 ```Code contains some comments that helps to understand from our side. However, some code blocks would need more comments.```
 
