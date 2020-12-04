@@ -31,3 +31,13 @@ This issue was tested just as described in the title:
 15. The platform stops trying to send the request and instead just logs the error of ConnectTimeoutException and throws the error, allowing the rest of the code to handle it how it wants.  
   
 **This is according to plan, as the platform sent the message 3 times with increasing intervals and the outcome is returned for the rest of the code to use**
+
+### The connector takes care of validating web-hook events. This is tested by sending fake web-hook events to the connector and seeing whether it notices.
+1. We successfully managed to spoof a message sent to our MessengerBotBasic, saying "Hi" and got the normal response to "Hi".
+![Screenshot of a message spoof with a 200OK response](https://user-images.githubusercontent.com/44434930/101167604-d9844d80-3642-11eb-8f3f-3062e789df87.PNG)
+2. We edited one digit in SHA1 and the bot didn't send the normal response to "Hi".
+![Screenshot of a failed spoof with an incorrect SHA1 and a 403FORBIDDEN](https://user-images.githubusercontent.com/44434930/101167607-dab57a80-3642-11eb-83a9-a24a351b55ba.PNG)
+3. We removed the sender id in the the spoofed message and recalculated the SHA1 for the new body. The bot didn't send the normal response to "Hi".
+![Screenshot of the message with a body, where sender id is missing.](https://user-images.githubusercontent.com/44434930/101167613-ddb06b00-3642-11eb-8a92-9e5e48f6d891.PNG)
+
+**Addendum.** Unless you perform a MITM attack, there is no way for you to know either the body (or the SHA1 you calculate based off of it) or the sender id that you need to intercept communications with another person. It should be noted that the message itself is not encrypted end-to-end.
