@@ -26,7 +26,7 @@ This issue was tested just as described in the title:
 10. Step 8 repeats
 11. The platform tries to send it again for the 2. time (1000 ms delay)
 12. Step 8 repeats
-13. THe platform tries to send it for the last time (1500 ms delay)
+13. The platform tries to send it for the last time (1500 ms delay)
 14. Step 8 repeats
 15. The platform stops trying to send the request and instead just logs the error of ConnectTimeoutException and throws the error, allowing the rest of the code to handle it how it wants.  
   
