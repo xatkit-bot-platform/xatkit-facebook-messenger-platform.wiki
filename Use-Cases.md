@@ -19,16 +19,16 @@ Developer
 
 
 
-## UC-2a: Sending standard templates upon receiving events from another platform  
+## UC-2a: Sending ~standard templates~ messages upon receiving events from another platform  
 **Preconditions:**  
 User has a Facebook Developer account, a Facebook Messenger app, a webhook app, and an URL to connect it through. The app is already authenticated (UC-3).  The connector already has at least one active session. User has some other platform that has events.  
 **Primary actor:**  
 Developer  
 **Main scenario:**  
-1. The developer uses methods provided by Xatkit Core to program their bot to receive events from another platform and to keep track of the state (defined according to the standard template) any given session is in. The state determines how their bot reacts.
+1. The developer uses methods provided by Xatkit Core to program their bot to receive events from another platform and to keep track of the state any given session is in. The state determines how their bot reacts.
 1. The developer runs the programme.
-1. The bot receives an event from the other platform and, if an individual is in a state waiting for a standard template, asks the connector for it. If multiple individuals are in the same state, waiting for the standard template, they will all receive it at once. _[Due to [Facebook changes](https://developers.facebook.com/docs/messenger-platform/europe-updates) templates will probably not work on non-mobile devices, therefore we can at best just send an image (which has not worked (01.12.2020 - 04.12.2020+) due to [Facebook's own bug](https://developers.facebook.com/support/bugs/227292448744198/))]_
-1. The connector takes the developer's standard template and transforms it into a JSON and sends it to Facebook Messenger and waits for a response. _[See last comment]_  
+1. The bot receives an event from the other platform and, if an individual is in a state waiting for a message, asks the connector for it. If multiple individuals are in the same state, waiting for the message, they will all receive it at once. _[Due to [Facebook changes](https://developers.facebook.com/docs/messenger-platform/europe-updates) the originally developed and working templates will probably not work on non-mobile devices, therefore we can at best just send a message with an image (which has not worked (01.12.2020 - 04.12.2020+) due to [Facebook's own bug](https://developers.facebook.com/support/bugs/227292448744198/)) however the bot we created does not send images upon receiving events and we did not want to change the idea and working  mechanics of the bot this much to fit the usecase]_
+1. The connector takes the developer's message (with an optional image) and transforms it into a JSON and sends it to Facebook Messenger and waits for a response. _[See last comment]_  
 
 **Alternative scenarios:**  
 1. The developer's defined standard template is not accepted for any reason. The connector will receive an error code from Facebook Messenger and log the incident. _[See last comment, but we can also log image sending failures]_
