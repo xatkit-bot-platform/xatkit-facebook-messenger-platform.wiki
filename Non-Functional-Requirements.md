@@ -18,7 +18,7 @@ This issue was tested just as described in the title:
 2. We then stopped running the bot (which does not break the webhook verification in Facebook).
 3. We then edited our platform's SEND_API_URL variable, to send outgoing events and intents instead of the Facebook API URL to a nonexisting URL
 4. We then restarted the bot with the altered platform
-5. We then sent a variety of messages to the bot on Messenger ("How are you", "Random text" and "GenericTemplate", "File").
+5. We then sent a variety of messages to the bot on Messenger ("How are you", "Random text" and "GenericTemplate").
 6. We then checked the logs to see what happened inside the platform.
 7. According to the  logs, the platform receives the message and makes a fitting intent from it. Then the bot has the platform send a POST request to SEND_API_URL (which is a nonexisting URL).
 8. After 10000 ms the platform stops trying to connect a socket to the given URL and returns a ConnectTimeoutException.
@@ -30,8 +30,12 @@ This issue was tested just as described in the title:
 14. Step 8 repeats
 15. The platform stops trying to send the request and instead just logs the error of ConnectTimeoutException and throws the error, allowing the rest of the code to handle it how it wants.  
   
-**This is according to plan, as the platform sent the message 3 times with increasing intervals and the outcome is returned for the rest of the code to use**
+**This is according to plan, as the platform sent the message 3 times with increasing intervals and the outcome is returned for the rest of the code to use**  
 
+Image of intent processing and the first resending  
+![Image of intent processing and the first resending](https://user-images.githubusercontent.com/44434441/101167864-3a138a80-3643-11eb-8164-8ccc96bfa836.PNG)
+Image of the second and third resending + action conclusion   
+![Image of the second and third resending + action conclusion](https://user-images.githubusercontent.com/44434441/101167866-3aac2100-3643-11eb-9b7a-b084a62e8773.PNG)
 ### The connector takes care of validating web-hook events. This is tested by sending fake web-hook events to the connector and seeing whether it notices.
 1. We successfully managed to spoof a message sent to our MessengerBotBasic, saying "Hi" and got the normal response to "Hi".
 ![Screenshot of a message spoof with a 200OK response](https://user-images.githubusercontent.com/44434930/101167604-d9844d80-3642-11eb-8f3f-3062e789df87.PNG)
