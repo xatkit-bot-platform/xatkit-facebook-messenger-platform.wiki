@@ -47,7 +47,7 @@ _3rd iteration_
 * `use_reaction_text` to use the reaction string to create intents instead of emojis on reactions (false by default).
 * `use_title_text` to use the title string to create intents instead of payloads on postbacks (false by default).
 
-# Release 3
+# [Release 3](https://github.com/xatkit-bot-platform/xatkit-facebook-messenger-platform/releases/tag/2.0)
 _4th iteration_
 ## Features:
 * Refactored Strings in MessengerUtils and removed a typo.
