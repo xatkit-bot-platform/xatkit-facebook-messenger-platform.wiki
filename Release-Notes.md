@@ -46,3 +46,19 @@ _3rd iteration_
 * `xatkit.messenger.intent_from_reaction` to handle `message_reactions` as intents instead of events (false by default).
 * `use_reaction_text` to use the reaction string to create intents instead of emojis on reactions (false by default).
 * `use_title_text` to use the title string to create intents instead of payloads on postbacks (false by default).
+
+# Release 3
+_4th iteration_
+## Features:
+* Refactored Strings in MessengerUtils and removed a typo.
+* Added documentation about specific actions to example bot.
+* Added readme documentation that gives an overview if intentproviders, events, actions, and options.
+* Added javadocs to most methods and classes, in general our code is way more commented.
+* Added an extra text naturalization feature (it makes typos).
+* Refactored the Response system for Messages. Both normal and error responses now are of the same type, so there's no need to use instanceOf logic anymore.
+* You can now send attachments directly, like you could before with strings. Everything else is taken care of for you.
+* Refactored Actions in general to look cleaner and work better. There were briefly two methods that executed requests in order to send files, now there is one only method again called 'executeReply'.
+* Cleaned our code based on Codacy's feedback.
+## Configuration properties
+* Configurations were refactored and should all have `xatkit.messenger` at the start now. They also now have common contexts for similar properties.
+* Created a new boolean option called `xatkit.messenger.naturalize_text` to turn naturalization on and off (false by default).
