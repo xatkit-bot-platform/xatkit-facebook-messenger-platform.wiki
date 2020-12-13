@@ -1,1 +1,5 @@
-a
+**SikliX** was used in the project to replace CI automated system tests, due to reasons explained in [wiki](https://github.com/xatkit-bot-platform/xatkit-facebook-messenger-platform/wiki/System-Testing-the-Platform).  
+As of writing this on 13.12.2020, Facebook has developed a new problem for sending messages on the browser Messenger to pages (which is needed to communicate with built bots). When sending a message, it will create an error as seen from this image. ![GreatWorkFB](https://user-images.githubusercontent.com/44434441/102017347-16e98900-3d6f-11eb-8bcf-b797ccc167ba.PNG)  
+This problem does not happen in the Messenger Windows App and mobile phones, but as the tests were written with the browser version in mind (because we didn't see a complete removal of page communication coming), tests will fail until the browser version is fixed. Rewriting the tests for the App version would not be worth the time spent, as the App itself is still not finished and could change / break any day.  
+
+Another problem that can arise, even if the browser problem is solved, is the upcoming set of [Facebook changes](https://developers.facebook.com/docs/messenger-platform/europe-updates) on 16.12.2020, which might either break the bot itself, therefore breaking the tests, or the changes could come with a graphical overhaul, making the SikuliX graphical tests invalid.
