@@ -6,6 +6,7 @@
 * Continuous integration has been set up using Travis CI.
 * Travis deploys the bot and the platform on a server, runs the unit tests and then does not run the [system tests](https://github.com/xatkit-bot-platform/xatkit-facebook-messenger-platform/wiki/System-Testing-the-Platform).  
 ## [Response to peer review](https://github.com/xatkit-bot-platform/xatkit-facebook-messenger-platform/wiki/Response-to-Peer-Review)
+## [New problems with testing using SikuliX](https://github.com/xatkit-bot-platform/xatkit-facebook-messenger-platform/wiki/SikuliX-visual-testing-(and-why-it-might-not-work))
 ## [Internal acceptance testing](https://github.com/xatkit-bot-platform/xatkit-messenger-bot-examples/wiki/Internal-Testing)
 ## [Non-functional requirements verification](https://github.com/xatkit-bot-platform/xatkit-facebook-messenger-platform/wiki/Non-Functional-Requirements#detailed-testing-description)
 ## Scope
