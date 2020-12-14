@@ -16,3 +16,5 @@ This project was made in the context of a student software development course in
 ## Peer Review and Peer Review response
 * [Peer Review](https://github.com/xatkit-bot-platform/xatkit-facebook-messenger-platform/wiki/Peer-Review)
 * [Response to Peer Review](https://github.com/xatkit-bot-platform/xatkit-facebook-messenger-platform/wiki/Response-to-Peer-Review)
+
+## [Project Summary](https://github.com/xatkit-bot-platform/xatkit-facebook-messenger-platform/wiki/Project-Summary)
