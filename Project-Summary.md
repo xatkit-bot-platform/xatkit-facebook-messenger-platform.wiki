@@ -1,12 +1,13 @@
 ## Introduction
-Our project is about creating a Messenger extension for Xatkit, which allows developers to create bots without having to deal with the small details in various platforms' API's. In order to showcase our built features for Messenger, we also built demonstrative bots. One, which just contains the different features of the connector, and a more complex bot, which can connect Messenger and Slack and provide entertaining conversation for the user. The latter bot has 2 versions - one for mobile and one for desktop version.
+We created a Messenger extension for Xatkit, which allows developers to create bots without having to deal with the nitty gritty details that various platforms have for their APIs. In order to showcase the features we implemented from the Messenger API, we also built one proof-of-concept bot and one tutorial bot. The latter just uses most of the features revealed by the connector, the other is more like a working example of what an actual complex bot would be like. In addition to communication with Messenger, it also makes use out of Xatkit's modularity and bidirectionality by forwarding some conversations to Slack and back. For this bot, due to Facebook turning off some features to comply with European law, we also made 2 versions of it - one for mobile and one for desktop.
 ## What went well  
-*  Teamwork and tasks distribution went well between teammates. This includes scheduling of tasks.
+*  Tasks distribution and overall teamwork and communication.
+*  Scoping and scheduling.
 *  Teamwork with the client went well - we shared enough information between eachother to complete tasks and have similar understandings while not annoying eachother.
-*  Mentoring sessions went well as we got all the information we wanted about the course and project related problems and [hopefully] informed the mentor to a satisfying extent.
-*  Editing the wiki and writing documentation went well.
+*  Communicating without mentor and clients. We didn't have more less meetings with our client than was necessary. We kept them up to date on problems we ran into and what we were working on.
+*  We didn't have any problems with documentation, since we did it consistently and throughout and had a good grasp of what our clients required and what we were planning to do.
 ## What could have been improved  
-*  Some problems arose from the team having different or old versions of Xatkit. Some hours of development time could have been saved had we checked more regularily, if we all had the same version.
+*  Version managemet. Some problems arose from the team having different or old versions of Xatkit. Some hours of development time could have been saved had we checked more regularly whether we were all on the same build.
 *  During the development of our connector, Xatkit changed the way their connectors are structured. Our connector currently has the old structure due to time constraints, but it could be refactored to reflect the Xatkit's new structure. It would probably have been better, had we just refactored the code once the new structure was released.
 *  Facebook's development changes should have been read more carefully. That way we would have had more time to deal with all the new rules by Facebook. Facebook sent messages about upcoming changes at times, but sometimes these messages came too late.
 *  The automated system tests could have been handled better. As we faced a multitude of problems writing them in both Iteration 3 and 4, mostly due to Facebook and its authentication, it would have probably been better to just give up and focus on developing the connector.
