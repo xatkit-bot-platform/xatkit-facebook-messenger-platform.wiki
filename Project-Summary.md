@@ -3,11 +3,12 @@ Our project is about creating a Messenger extension for Xatkit, which allows dev
 ## What went well  
 *  Teamwork and tasks distribution went well between teammates. This includes scheduling of tasks.
 *  Teamwork with the client went well - we shared enough information between eachother to complete tasks and have similar understandings while not annoying eachother.
-*  Mentoring sessions went well.
+*  Mentoring sessions went well as we got all the information we wanted about the course and project related problems and [hopefully] informed the mentor to a satisfying extent.
 *  Editing the wiki and writing documentation went well.
 ## What could have been improved  
-*  Some problems arose from the team having different or old versions of Xatkit. Some hours of development time could have been saved had we checked more regularily, if Xatkit was updated.
-*  During the development of our connector, Xatkit changed the way their connectors are structured. Our connector currently has the old structure due to time constraints, but it could be refactored to reflect the Xatkit's new structure.
+*  Some problems arose from the team having different or old versions of Xatkit. Some hours of development time could have been saved had we checked more regularily, if we all had the same version.
+*  During the development of our connector, Xatkit changed the way their connectors are structured. Our connector currently has the old structure due to time constraints, but it could be refactored to reflect the Xatkit's new structure. It would probably have been better, had we just refactored the code once the new structure was released.
+*  The automated system tests could have been handled better. As we faced a multitude of problems writing them in both Iteration 3 and 4, mostly due to Facebook and its authentication, it would have probably been better to just give up and focus on developing the connector.
 ## What was changed compared to the original plan  
 Originally a lot more features were planned for the platform
 *  Events from the page itself were planned, like when someone comments on the page or likes the page, however due to Facebook requiring validation for those developers to get those events, those events were not implemented.
